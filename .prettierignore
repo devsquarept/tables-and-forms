@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+
+# Logs
+*.log
+
+# lock files
+pnpm-lock.yaml
+
+convex/_generated
+
+locales/**/*.d.json.ts
